@@ -6,13 +6,8 @@
    ```bash
    git clone git@github.com:alisonpeard/iecdt-adaptive-infra.git
    ```
-1. Get the tutorial data by:
-   * Downloading it from [here](https://drive.google.com/drive/folders/1pU8Y6sm2FxZVFJTiemxBPr_-c33OhaGy)
-   * Copying it from `/gws/nopw/j04/iecdt/adaptive-infra/data`:
-     ```bash
-     scp -r /gws/nopw/j04/iecdt/adaptive-infra/data /home/users/<username>/iecdt-adaptive-infra/
-     ```
-1. Make the environment (adapted from [here](https://help.jasmin.ac.uk/docs/interactive-computing/creating-a-virtual-environment-in-the-notebooks-service/))
+2. Get the tutorial data by downloading it from [here](https://drive.google.com/drive/folders/1pU8Y6sm2FxZVFJTiemxBPr_-c33OhaGy)
+3. Make the environment (adapted from [here](https://help.jasmin.ac.uk/docs/interactive-computing/creating-a-virtual-environment-in-the-notebooks-service/))
 
    To get started, open the [JASMIN notebooks service](https://notebooks.jasmin.ac.uk/) and in the launcher click the "Terminal" button. A bash shell will appear.
 
